@@ -180,3 +180,41 @@ header {
         margin: 20px auto;
     }
 }
+
+/* =========================
+   PhD PROJECT
+   ========================= */
+.project-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    margin: 10px 0;
+    transform: translateX(-10px);
+}
+.flow-box {
+    width: 85%;
+    padding: 6px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    box-sizing: border-box;
+}
+.flow-arrow {
+    font-size: 18px;
+    line-height: 1;
+}
+.line-qrcode {
+    width: 40%;
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+@media (max-width: 700px) {
+    .line-qrcode {
+        width: 50%;
+        max-width: 180px;
+    }
+}
